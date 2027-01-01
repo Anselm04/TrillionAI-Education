@@ -1,0 +1,25 @@
+name: trillionai_identity
+description: Reusable TrillionAI Identity authentication client
+publish_to: none
+version: 0.1.0+1
+environment:
+  # Necessary lower bounds from shared_preferences; see the locked CI toolchain.
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: '>=3.35.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.18.3
+  passkeys_platform_interface: 2.11.0
+  flutter_secure_storage: 10.3.4
+  shared_preferences: ^2.5.5
+  zxcvbnm: 1.1.2
+  crypto: 3.0.8
+  http: ^1.6.0
+  qr_flutter: ^4.1.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
